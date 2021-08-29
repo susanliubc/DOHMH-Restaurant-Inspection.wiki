@@ -1,1 +1,1 @@
-![critical violation](https://github.com/susanliubc/DOHMH-Restaurant-Inspection/blob/main/Critical%20violation%20analysis.png)Welcome to the DOHMH-Restaurant-Inspection wiki!
+![Non critical violation](https://github.com/susanliubc/DOHMH-Restaurant-Inspection/blob/main/Non%20critical%20violation%20analysis.png)![critical violation](https://github.com/susanliubc/DOHMH-Restaurant-Inspection/blob/main/Critical%20violation%20analysis.png)Welcome to the DOHMH-Restaurant-Inspection wiki!
